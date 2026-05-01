@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-05-01T19:25:21.713Z",
+    "end": "2026-05-01T19:25:21.719Z",
+    "duration": 6,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "77d0f611-1f71-4389-91f0-e41325edb7a6",
+      "title": "",
+      "fullFile": "C:\\Projects\\Programacao\\Desafio\\test\\login.test.js",
+      "file": "\\test\\login.test.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "565ec1a0-a44c-42d3-a509-ab55c9dd354c",
+          "title": "Desafio efetuar login",
+          "fullFile": "C:\\Projects\\Programacao\\Desafio\\test\\login.test.js",
+          "file": "\\test\\login.test.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Validar que o usuário fez o login com sucesso",
+              "fullTitle": "Desafio efetuar login Validar que o usuário fez o login com sucesso",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Arrange\nconst email = 'maylacristina@pgats3.com.br';\nconst senha = '123456';\n//Act\nconst loginComSucesso = acessarLogin(email, senha);\n//Assert\nassert.equal(loginComSucesso, 'Login efetuado com sucesso');",
+              "err": {},
+              "uuid": "7f82d6cf-a449-4e41-8ade-141485da214d",
+              "parentUUID": "565ec1a0-a44c-42d3-a509-ab55c9dd354c",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que a credencial do usuário está expirada",
+              "fullTitle": "Desafio efetuar login Validar que a credencial do usuário está expirada",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Arrange\nconst email = 'duda_maria@pgats3.com.br';\nconst senha = 'acessoExpirado123';\n//Act\nconst retornoCredenciais = acessarLogin(email, senha);\n//Assert\nassert.equal(\n  retornoCredenciais,\n  'Seu email e senha estão corretos, mas o seu acesso está expirado.',\n);",
+              "err": {},
+              "uuid": "7f5e954d-f692-4830-b36f-f115a0817b8e",
+              "parentUUID": "565ec1a0-a44c-42d3-a509-ab55c9dd354c",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que o email não existe",
+              "fullTitle": "Desafio efetuar login Validar que o email não existe",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Arrange\nconst email = 'naoexiste@email.com';\nconst senha = 123456;\n//Act\nconst resultado = acessarLogin(email, senha);\n//Assert\nassert.equal(resultado, 'Credenciais incorretas');",
+              "err": {},
+              "uuid": "42022b99-e87c-4e18-a4b7-22f352973cb9",
+              "parentUUID": "565ec1a0-a44c-42d3-a509-ab55c9dd354c",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que a senha está incorreta para o usuário encontrado",
+              "fullTitle": "Desafio efetuar login Validar que a senha está incorreta para o usuário encontrado",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Arrange\nconst email = 'maylacristina@pgats3.com.br';\nconst senha = 111111;\n//Act\nconst resultado = acessarLogin(email, senha);\n//Assert\nassert.equal(resultado, 'Sua senha está incorreta para o seu e-mail');",
+              "err": {},
+              "uuid": "b1fb54e4-4910-4c21-a3b4-c06aa4d732db",
+              "parentUUID": "565ec1a0-a44c-42d3-a509-ab55c9dd354c",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "7f82d6cf-a449-4e41-8ade-141485da214d",
+            "7f5e954d-f692-4830-b36f-f115a0817b8e",
+            "42022b99-e87c-4e18-a4b7-22f352973cb9",
+            "b1fb54e4-4910-4c21-a3b4-c06aa4d732db"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 0,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.5"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}
